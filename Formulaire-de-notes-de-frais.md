@@ -1,4 +1,4 @@
-# ✅ Créer un formulaire de **notes de frais**
+# ✅ Gérer un formulaire de **notes de frais**
 
 Pour créer un nouveau formulaire de notes de frais, connectez-vous avec un **compte administrateur**, puis rendez-vous dans le menu :
 
