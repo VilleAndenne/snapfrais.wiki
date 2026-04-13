@@ -2,7 +2,7 @@
 
 Ce guide s'adresse aux **administrateurs** de SnapFrais, typiquement les agents du **Service des Ressources Humaines (SRH)**, en charge du paramétrage de la plateforme et du suivi global des notes de frais.
 
-> 👉 Pour l'administration **technique** (impersonation, support, configuration avancée), voir le [Guide Super administrateur](Guide-Super-Admin.md).
+> 👉 Pour l'administration **technique** (impersonation, support, configuration avancée), voir le [[Guide super administrateur]].
 
 ---
 
@@ -92,7 +92,7 @@ Menu : **Départements**.
 
 ### Structure hiérarchique
 
-Les départements forment un **arbre** : chaque département peut avoir un **parent** et plusieurs **enfants**. Cette structure conditionne le routage de validation des notes de frais ([voir le workflow](Workflow-de-validation.md)).
+Les départements forment un **arbre** : chaque département peut avoir un **parent** et plusieurs **enfants**. Cette structure conditionne le routage de validation des notes de frais (voir [[Flux de validation]]).
 
 ### Créer un département
 
@@ -266,6 +266,6 @@ Les CGU sont modifiables directement dans le code source (fichier `resources/js/
 
 ## Voir aussi
 
-- [Guide Super administrateur](Guide-Super-Admin.md)
-- [Workflow de validation](Workflow-de-validation.md)
-- [Glossaire](Glossaire.md)
+- [[Guide super administrateur]]
+- [[Flux de validation]]
+- [[Glossaire]]
