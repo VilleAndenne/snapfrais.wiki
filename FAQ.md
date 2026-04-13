@@ -104,7 +104,7 @@ C'est possible uniquement si vous êtes **seul chef d'un département racine** (
 
 ### Comment ajouter un nouveau chef de département ?
 
-En tant qu'administrateur : **Départements → ouvrir le département → ajouter l'utilisateur comme chef**. Voir le [Guide Administrateur](Guide-Admin.md#3-gestion-des-départements).
+En tant qu'administrateur : **Départements → ouvrir le département → ajouter l'utilisateur comme chef**. Voir le [Guide administrateur](Guide-administrateur#3-gestion-des-départements).
 
 ### Comment mettre à jour un barème kilométrique ?
 
@@ -112,11 +112,11 @@ En tant qu'administrateur : **Départements → ouvrir le département → ajout
 
 ### Un utilisateur a été supprimé par erreur, que faire ?
 
-Contactez un **super administrateur** qui pourra le [restaurer](Guide-Super-Admin.md#4-restauration-dutilisateurs-supprimés).
+Contactez un **super administrateur** qui pourra le [restaurer](Guide-super-administrateurs#4-restauration-dutilisateurs-supprimés).
 
 ### Comment exporter les notes pour la comptabilité ?
 
-**Notes de frais → Exporter**, filtrer sur la période et le statut *Validées*, puis choisir le format. Voir le [Guide Administrateur](Guide-Admin.md#6-export-pour-mise-en-paiement).
+**Notes de frais → Exporter**, filtrer sur la période et le statut *Validées*, puis choisir le format. Voir le [Guide administrateur](Guide-administrateur#6-export-pour-mise-en-paiement).
 
 ---
 
@@ -153,7 +153,7 @@ C'est normal : les CGU ont été **mises à jour**. Lisez la nouvelle version et
 
 ## ❓ Autre
 
-Votre question n'est pas listée ici ? Consultez le [Glossaire](Glossaire.md) ou contactez :
+Votre question n'est pas listée ici ? Consultez le [[Glossaire]] ou contactez :
 
 - le **service RH** pour une question métier (barème, refus, processus) ;
 - le **support informatique** pour un bug ou une question technique.
