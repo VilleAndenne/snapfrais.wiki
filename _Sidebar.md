@@ -8,14 +8,14 @@
 
 ### 👥 Guides par rôle
 
-- [Agent](Guide-Agent)
-- [Agent validateur](Guide-Agent-Validateur)
-- [Administrateur](Guide-Admin)
-- [Super administrateur](Guide-Super-Admin)
+- [Agent](Guide agents)
+- [Agent validateur](Guide responsable)
+- [Administrateur](Guide administrateur)
+- [Super administrateur](Guide Super Administrateur)
 
 ### 🔄 Processus
 
-- [Workflow de validation](Workflow-de-validation)
+- [Workflow de validation](Flux de validation)
 
 ### 📚 Références
 
