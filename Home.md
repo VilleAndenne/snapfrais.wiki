@@ -12,19 +12,19 @@ Ce wiki est destiné aux **utilisateurs métier** de SnapFrais. Choisissez votre
 
 | Rôle | Description | Guide |
 |---|---|---|
-| 👤 **Agent** | Déclare ses propres notes de frais | [Guide Agent](Guide-Agent.md) |
-| ✅ **Agent validateur** | Valide les notes de frais de ses subordonnés | [Guide Agent validateur](Guide-Agent-Validateur.md) |
-| 🛠️ **Administrateur** | Gère les utilisateurs, départements, formulaires, barèmes | [Guide Administrateur](Guide-Admin.md) |
-| 🔧 **Super administrateur** | Administration technique, impersonation, support | [Guide Super administrateur](Guide-Super-Admin.md) |
+| 👤 **Agent** | Déclare ses propres notes de frais | [[Guide agents]] |
+| ✅ **Agent validateur** | Valide les notes de frais de ses subordonnés | [[Guide responsable]] |
+| 🛠️ **Administrateur** | Gère les utilisateurs, départements, formulaires, barèmes | [[Guide administrateur]] |
+| 🔧 **Super administrateur** | Administration technique, impersonation, support | [[Guide super administrateurs]] |
 
 ---
 
 ## Pages utiles
 
-- [Premiers pas](Premiers-pas.md) — connexion, CGU, profil, notifications
-- [Workflow de validation](Workflow-de-validation.md) — cycle de vie d'une note de frais
-- [FAQ](FAQ.md) — questions fréquentes
-- [Glossaire](Glossaire.md) — définitions des termes métier
+- [[Premiers pas]] — connexion, CGU, profil, notifications
+- [[Flux de validation]] — cycle de vie d'une note de frais
+- [[FAQ]] — questions fréquentes
+- [[Glossaire]] — définitions des termes métier
 
 ---
 
@@ -53,6 +53,6 @@ Chaque note de frais :
 
 ## Besoin d'aide ?
 
-- Consultez d'abord la [FAQ](FAQ.md).
+- Consultez d'abord la [[FAQ]].
 - Pour une question métier (barème, validation, refus…) : contactez le service RH.
 - Pour un bug ou une question technique : contactez le support informatique.
