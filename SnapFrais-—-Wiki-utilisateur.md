@@ -1,5 +1,3 @@
-# SnapFrais — Wiki utilisateur
-
 Bienvenue dans la documentation utilisateur de **SnapFrais**, la plateforme de gestion des notes de frais de la Ville d'Andenne.
 
 SnapFrais permet aux agents communaux de déclarer leurs frais professionnels (déplacements, achats, indemnités, etc.), à leurs responsables hiérarchiques de les valider, et au service des Ressources Humaines (SRH) de piloter l'ensemble du processus.
