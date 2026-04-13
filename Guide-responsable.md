@@ -2,7 +2,7 @@
 
 Ce guide s'adresse aux **chefs de département** (agents validateurs) qui valident les notes de frais de leurs subordonnés.
 
-> 👉 Un agent validateur est **aussi** un agent. Pour soumettre vos **propres** notes de frais, consultez le [Guide Agent](Guide-Agent.md).
+> 👉 Un agent validateur est **aussi** un agent. Pour soumettre vos **propres** notes de frais, consultez le [[Guide agents]].
 
 ---
 
@@ -177,6 +177,6 @@ Dans **Paramètres → Notifications**, vous pouvez activer :
 
 ## Voir aussi
 
-- [Workflow de validation](Workflow-de-validation.md)
-- [Guide Agent](Guide-Agent.md) — utile pour comprendre ce que voient vos agents
-- [FAQ](FAQ.md)
+- [[Flux de validation]]
+- [[Guide agents]] — utile pour comprendre ce que voient vos agents
+- [[FAQ]]
