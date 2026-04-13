@@ -98,7 +98,7 @@ Cliquez sur votre avatar en haut à droite, puis sur **Se déconnecter**.
 
 Selon votre rôle, continuez avec :
 
-- [Guide Agent](Guide-Agent.md)
-- [Guide Agent validateur](Guide-Agent-Validateur.md)
-- [Guide Administrateur](Guide-Admin.md)
-- [Guide Super administrateur](Guide-Super-Admin.md)
+- [[Guide agents]]
+- [[Guide responsable]]
+- [[Guide administrateur]]
+- [[Guide super administrateur]]
