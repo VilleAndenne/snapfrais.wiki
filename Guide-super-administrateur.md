@@ -2,7 +2,7 @@
 
 Ce guide s'adresse aux **super administrateurs** de SnapFrais, responsables de l'**administration technique** de la plateforme.
 
-> 👉 Les fonctionnalités **fonctionnelles** (gestion des utilisateurs, formulaires, départements…) sont décrites dans le [Guide Administrateur](Guide-Admin.md). Ce guide se concentre sur ce qui est **spécifique** au super admin.
+> 👉 Les fonctionnalités **fonctionnelles** (gestion des utilisateurs, formulaires, départements…) sont décrites dans le [[Guide administrateur]]. Ce guide se concentre sur ce qui est **spécifique** au super admin.
 
 ---
 
@@ -44,7 +44,7 @@ Pour promouvoir ou rétrograder un utilisateur :
 2. Cochez (ou décochez) **Super administrateur**.
 3. Enregistrez.
 
-> 📒 Cette action est consignée dans le [journal d'activité](Guide-Admin.md#8-journal-dactivité).
+> 📒 Cette action est consignée dans le [journal d'activité](Guide-administrateur#8-journal-dactivité).
 
 ---
 
@@ -110,7 +110,7 @@ En tant que super administrateur, vous pouvez :
 
 Procédure recommandée lorsqu'un utilisateur signale un problème :
 
-1. **Vérifier** dans le [journal d'activité](Guide-Admin.md#8-journal-dactivité) les actions récentes de l'utilisateur.
+1. **Vérifier** dans le [journal d'activité](Guide-administrateur#8-journal-dactivité) les actions récentes de l'utilisateur.
 2. **Demander** une capture d'écran et l'URL de la page.
 3. **Impersonifier** l'utilisateur si nécessaire pour reproduire le problème.
 4. **Consigner** la résolution (ticket interne, commentaire…).
@@ -145,6 +145,6 @@ La restauration des données (base de données, fichiers téléversés) est gér
 
 ## Voir aussi
 
-- [Guide Administrateur](Guide-Admin.md)
-- [Workflow de validation](Workflow-de-validation.md)
-- [FAQ](FAQ.md)
+- [[Guide administrateur]]
+- [[Flux de validation]]
+- [[FAQ]]
