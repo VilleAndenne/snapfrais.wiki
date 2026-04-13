@@ -11,6 +11,7 @@
 - [[Guide agents]]
 - [[Guide responsable]]
 - [[Guide administrateur]]
+- [[Guide super administrateur]]
 
 ### 🔄 Processus
 
