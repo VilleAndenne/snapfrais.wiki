@@ -2,7 +2,7 @@
 
 Ce guide s'adresse aux **agents** qui souhaitent déclarer leurs frais professionnels sur SnapFrais. Vous y trouverez tout ce qu'il faut savoir pour créer, compléter, soumettre et suivre vos notes de frais.
 
-> 👉 Si vous êtes également **chef de département**, consultez en complément le [Guide Agent validateur](Guide-Agent-Validateur.md).
+> 👉 Si vous êtes également **chef de département**, consultez en complément le [[Guide responsable]].
 
 ---
 
@@ -203,7 +203,7 @@ La page **Tableau de bord** (menu principal) affiche :
 
 - vos notes de frais **en cours** (brouillons et en attente) ;
 - vos notes **récemment validées** ;
-- si vous êtes validateur, un bloc dédié avec les notes **à valider** ([voir le guide validateur](Guide-Agent-Validateur.md)).
+- si vous êtes validateur, un bloc dédié avec les notes **à valider** (voir le [[Guide responsable]]).
 
 ---
 
@@ -213,4 +213,4 @@ La page **Tableau de bord** (menu principal) affiche :
 - **Mon trajet réel diffère du trajet calculé automatiquement.** → Précisez-le dans la description et joignez un justificatif (ticket de péage, d'essence…).
 - **J'ai perdu un ticket.** → Signalez-le à votre validateur dans la description ; c'est lui qui décidera d'accepter ou non.
 
-Voir aussi la [FAQ complète](FAQ.md).
+Voir aussi la [[FAQ]] complète.
