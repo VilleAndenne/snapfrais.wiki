@@ -1,159 +1,173 @@
-# FAQ — Questions fréquentes
+# Workflow de validation
 
-## 🔐 Connexion & compte
-
-### Je n'arrive pas à me connecter.
-
-Vérifiez :
-
-1. que votre **adresse e-mail** est correctement saisie (souvent l'adresse professionnelle `@ac.andenne.be` ou équivalente) ;
-2. que la touche **Verr Maj** n'est pas activée pour le mot de passe ;
-3. que votre compte n'est pas **désactivé** (contactez le service RH).
-
-Si rien ne fonctionne, utilisez le lien **Mot de passe oublié ?**.
-
-### Je n'ai pas reçu l'e-mail de réinitialisation.
-
-- Vérifiez votre dossier **Spam / Courrier indésirable**.
-- Patientez quelques minutes.
-- Si rien n'arrive, contactez le support informatique.
-
-### Puis-je modifier mon adresse e-mail ?
-
-Oui, dans **Paramètres → Profil**. Attention : vous devez désormais vous connecter avec cette nouvelle adresse.
-
-### Puis-je supprimer mon compte ?
-
-Non. La suppression est réservée aux administrateurs (pour préserver l'historique des notes de frais).
+Cette page décrit le **cycle de vie complet** d'une note de frais dans SnapFrais, depuis sa création jusqu'à son paiement, et les règles de **routage hiérarchique** qui déterminent qui valide quoi.
 
 ---
 
-## 📝 Notes de frais
+## 1. Les quatre statuts d'une note
 
-### Je ne trouve pas le bon formulaire.
+```
+┌─────────────┐   Soumission   ┌──────────────────────┐  Validation  ┌────────────┐
+│  Brouillon  │ ─────────────► │ En attente de        │ ───────────► │  Validée   │
+│  (Draft)    │                │ validation (Pending) │              │ (Approved) │
+└─────────────┘                └──────────┬───────────┘              └────────────┘
+       ▲                                  │
+       │         Refus avec motif         │
+       └──────────────────────────────────┘
+                                          │
+                                          ▼
+                                  ┌────────────┐
+                                  │  Refusée   │
+                                  │ (Rejected) │
+                                  └────────────┘
+```
 
-Si aucun formulaire ne correspond à votre situation, contactez le service RH : il pourra en créer un ou adapter un existant.
-
-### Le calcul automatique de distance est faux.
-
-Plusieurs causes possibles :
-
-- l'**adresse saisie** est incomplète ou imprécise (ajoutez le numéro et la ville) ;
-- vous avez pris un **détour** volontaire (travaux, embouteillages) → précisez-le dans la description ;
-- **Google Maps** ne connaît pas un chemin récent.
-
-Si le trajet réel est **significativement plus long**, signalez-le au validateur dans la description et, si possible, joignez une capture d'écran de votre itinéraire réel.
-
-### J'ai perdu un justificatif.
-
-Dans la description de la ligne concernée, expliquez la situation. C'est votre **validateur** qui décidera d'accepter ou de refuser. Pour certains frais (carburant, péage…), un **relevé bancaire** peut parfois servir de substitut.
-
-### Puis-je modifier une note déjà soumise ?
-
-Non, une note soumise est figée. Deux options :
-
-- demander au validateur de la **refuser** — vous pourrez alors la corriger ;
-- demander à un administrateur de la **remettre en brouillon**.
-
-### Puis-je supprimer une note déjà soumise ?
-
-Non, uniquement les brouillons. Voir question précédente.
-
-### Combien de temps avant d'être remboursé ?
-
-Cela dépend :
-
-1. du délai de **validation** par votre chef ;
-2. du **cycle d'export** du SRH (souvent mensuel) ;
-3. du **cycle de paie** interne.
-
-Comptez généralement **4 à 8 semaines** entre la soumission et le paiement.
-
-### Y a-t-il un plafond de remboursement ?
-
-Les plafonds éventuels sont définis par formulaire et barème, et calculés automatiquement. Contactez le SRH pour les règles applicables à votre cas.
+| Statut | Qui peut la voir ? | Qui peut agir dessus ? |
+|---|---|---|
+| **Brouillon** | L'auteur + les admins | Auteur : modifier, supprimer, soumettre |
+| **En attente de validation** | Auteur + validateurs de la chaîne + admins | Validateur : valider ou refuser. Admin : idem + remise en brouillon |
+| **Validée** | Tous les intervenants + admins | Admin : remettre en brouillon (correction post-validation) |
+| **Refusée** | Auteur + validateurs + admins | Auteur : modifier et resoumettre. Admin : remettre en brouillon |
 
 ---
 
-## ✅ Validation
+## 2. Qui valide qui ?
 
-### Je suis validateur, combien de temps ai-je pour valider ?
+Le routage dépend de la **position hiérarchique** de l'auteur dans les départements.
 
-Il n'y a pas de délai bloquant, mais il est recommandé de valider sous **5 jours ouvrés** pour ne pas retarder les remboursements. Un rappel automatique par e-mail est envoyé après quelques jours.
+### Cas 1 — Agent simple
 
-### Pourquoi je ne vois pas la note d'un de mes agents ?
+Un agent rattaché à un département, sans rôle de chef, soumet une note.
 
-Plusieurs raisons possibles :
+→ **Tous les chefs de son département direct** peuvent valider (sauf lui-même s'il se trouve être co-chef).
 
-- la note est encore en **brouillon** (l'agent ne l'a pas soumise) ;
-- l'agent n'est **pas rattaché** à votre département — vérifiez avec le SRH ;
-- la note a **déjà été validée** par un co-chef.
+### Cas 2 — Chef de département
 
-### Je dois valider une note que j'ai soumise moi-même.
+Un chef de département soumet une note.
 
-C'est possible uniquement si vous êtes **seul chef d'un département racine** (sans parent). Sinon, elle part automatiquement en escalade à votre supérieur ou à un co-chef.
+→ **Les chefs du département parent** valident (escalade N+1).
 
-### Je suis en congé, qui valide pendant mon absence ?
+- Si le département n'a **pas de parent** et que le chef est **seul chef**, il peut **valider sa propre note** (cas du directeur général).
+- Si le département n'a pas de parent mais a **plusieurs co-chefs**, ce sont les **autres co-chefs** qui valident.
 
-- Si votre département a **plusieurs co-chefs**, ils peuvent valider.
-- Sinon, demandez à un administrateur de **valider à votre place** temporairement, ou d'**ajouter un chef supplémentaire** durant votre absence.
+### Cas 3 — Co-chefs
 
----
+Deux (ou plus) chefs partagent la responsabilité d'un département.
 
-## 🛠️ Administration
+→ Un co-chef **ne peut pas** valider la note de son pair (séparation). C'est un chef du département parent qui intervient.
 
-### Comment ajouter un nouveau chef de département ?
+### Schéma d'exemple
 
-En tant qu'administrateur : **Départements → ouvrir le département → ajouter l'utilisateur comme chef**. Voir le [Guide administrateur](Guide-administrateur#3-gestion-des-départements).
+```
+              ┌────────────────────────────┐
+              │  Direction générale        │
+              │  Chefs : Alice             │  ←── valide Bob (chef Dépt. A)
+              └─────────┬──────────────────┘
+                        │                         ↳  valide Claire (cheffe Dépt. B)
+        ┌───────────────┼────────────────┐
+        │                                │
+ ┌──────▼───────┐                ┌───────▼────────┐
+ │ Département A│                │ Département B  │
+ │ Chef : Bob   │  ←─ Bob valide │ Chefs :        │
+ │              │     Arnaud     │ Claire, David  │ ←─ Claire et David ne valident
+ │ Agents :     │     et Béa     │                │    PAS leurs notes mutuelles
+ │ Arnaud, Béa  │                │ Agents :       │    (passe par Alice)
+ └──────────────┘                │ Chloé, Dora    │
+                                 └────────────────┘
+```
 
-### Comment mettre à jour un barème kilométrique ?
-
-**Formulaires → ouvrir le formulaire → type de coût kilométrique → ajouter une nouvelle période** avec la nouvelle valeur. Le barème s'applique automatiquement à partir de sa date d'entrée en vigueur.
-
-### Un utilisateur a été supprimé par erreur, que faire ?
-
-Contactez un **super administrateur** qui pourra le [restaurer](Guide-super-administrateurs#4-restauration-dutilisateurs-supprimés).
-
-### Comment exporter les notes pour la comptabilité ?
-
-**Notes de frais → Exporter**, filtrer sur la période et le statut *Validées*, puis choisir le format. Voir le [Guide administrateur](Guide-administrateur#6-export-pour-mise-en-paiement).
-
----
-
-## 📱 Application mobile
-
-### Existe-t-il une application mobile ?
-
-Oui, une application Expo/React Native accompagne la plateforme pour la saisie depuis le terrain (scan de tickets, etc.). Les modalités de distribution sont communiquées par le service informatique.
-
-### J'ai perdu mon téléphone, comment révoquer l'accès ?
-
-Contactez un **super administrateur**. Il peut révoquer immédiatement la session de l'appareil.
+- Arnaud soumet → validé par **Bob**.
+- Bob soumet → validé par **Alice** (parent).
+- Claire soumet → validée par **Alice** (co-chef David ne peut pas).
+- Chloé soumet → validée par **Claire** ou **David** (co-chefs).
+- Alice soumet → Alice est seule cheffe racine → elle se **valide elle-même** (cas de figure à éviter si possible, à privilégier un contrôle croisé).
 
 ---
 
-## 🐛 Problèmes techniques
+## 3. Étapes détaillées
 
-### La page est blanche / un bouton ne réagit pas.
+### Étape 1 — Création (Brouillon)
 
-1. **Rafraîchissez** la page (F5 ou Cmd+R).
-2. Essayez en **navigation privée** pour écarter un souci d'extension de navigateur.
-3. Videz le **cache** (Ctrl+Shift+Suppr).
-4. Si le problème persiste, **capturez l'écran** avec l'URL visible et contactez le support.
+- L'agent crée une note à partir d'un formulaire.
+- Il ajoute lignes de frais et justificatifs.
+- La note reste en brouillon tant qu'elle n'est pas soumise.
 
-### Je vois un message « Session expirée ».
+### Étape 2 — Soumission
 
-Votre session a été fermée pour inactivité. Reconnectez-vous simplement.
+- L'agent clique sur **Soumettre pour validation**.
+- La note est **figée** : plus aucune modification possible par l'auteur.
+- SnapFrais détermine automatiquement le ou les validateurs compétents.
+- Chaque validateur concerné reçoit une notification.
 
-### Les CGU me sont redemandées alors que je les avais acceptées.
+### Étape 3 — Validation
 
-C'est normal : les CGU ont été **mises à jour**. Lisez la nouvelle version et acceptez.
+Le validateur ouvre la note et choisit :
+
+- **Valider** → la note passe en *Validée* et entre dans les exports du SRH.
+- **Refuser** (avec motif obligatoire) → la note repasse en *Refusée* chez l'auteur.
+
+### Étape 4 — Résolution (si refus)
+
+- L'auteur lit le motif.
+- Il corrige la note (modification désormais possible).
+- Il la **resoumet**.
+- Le cycle reprend à l'étape 3.
+
+### Étape 5 — Export et paiement (hors SnapFrais)
+
+- Le SRH exporte les notes validées sur une période (Excel, PDF).
+- Le fichier est transmis à la comptabilité.
+- Le paiement est effectué selon les cycles de paie internes.
 
 ---
 
-## ❓ Autre
+## 4. Actions d'administration
 
-Votre question n'est pas listée ici ? Consultez le [[Glossaire]] ou contactez :
+Un administrateur peut rompre le cycle standard :
 
-- le **service RH** pour une question métier (barème, refus, processus) ;
-- le **support informatique** pour un bug ou une question technique.
+- **Remettre en brouillon** une note *Validée* ou *Refusée* — utile pour corriger une erreur a posteriori.
+- **Valider directement** une note en attente, même hors de sa chaîne hiérarchique.
+- **Refuser** n'importe quelle note.
+
+Toutes ces actions sont **tracées** dans le [journal d'activité](Guide-administrateur#8-journal-dactivité).
+
+---
+
+## 5. Notifications par e-mail
+
+| Événement | Destinataire |
+|---|---|
+| Soumission d'une note | L'auteur (accusé de réception) + validateurs compétents |
+| Validation | L'auteur |
+| Refus | L'auteur (avec motif) |
+| Rappel de validation | Validateurs (si note en attente depuis plusieurs jours) |
+
+Chaque utilisateur peut activer/désactiver ces notifications dans **Paramètres → Notifications**.
+
+---
+
+## 6. Cas particuliers
+
+### Un agent change de département
+
+- Les notes **déjà soumises** conservent leur chaîne de validation initiale.
+- Les **nouvelles notes** suivent la nouvelle hiérarchie.
+
+### Un chef de département quitte la plateforme
+
+- Ses subordonnés ne peuvent plus voir leurs notes validées (mais les admins oui).
+- **Avant** la suppression, l'administrateur doit **réaffecter** un autre chef au département concerné.
+
+### Un formulaire est désactivé
+
+- Les **notes existantes** continuent de fonctionner normalement.
+- Aucune **nouvelle note** ne peut utiliser ce formulaire.
+
+---
+
+## Voir aussi
+
+- [[Guide agents]]
+- [[Guide responsable]]
+- [[Guide administrateur]]
+- [[Glossaire]]
