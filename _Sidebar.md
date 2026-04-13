@@ -1,26 +1,25 @@
 ### 🏠 Accueil
 
-- [Home](Home)
+- [[Home]]
 
 ### 🚀 Démarrer
 
-- [Premiers pas](Premiers-pas)
+- [[Premiers pas]]
 
 ### 👥 Guides par rôle
 
-- [Agent](Guide agents)
-- [Agent validateur](Guide responsable)
-- [Administrateur](Guide administrateur)
-- [Super administrateur](Guide Super Administrateur)
+- [[Guide agents]]
+- [[Guide responsable]]
+- [[Guide administrateur]]
 
 ### 🔄 Processus
 
-- [Workflow de validation](Flux de validation)
+- [[Flux de validation]]
 
 ### 📚 Références
 
-- [FAQ](FAQ)
-- [Glossaire](Glossaire)
+- [[FAQ]]
+- [[Glossaire]]
 
 ---
 
