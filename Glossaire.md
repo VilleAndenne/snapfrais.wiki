@@ -6,25 +6,25 @@ Définitions des principaux termes utilisés dans SnapFrais et dans ce wiki.
 
 ### Agent
 
-Utilisateur de base de SnapFrais. Tout collaborateur de la Ville d'Andenne disposant d'un compte est un agent. Il peut créer et soumettre ses propres notes de frais. Voir [Guide Agent](Guide-Agent.md).
+Utilisateur de base de SnapFrais. Tout collaborateur de la Ville d'Andenne disposant d'un compte est un agent. Il peut créer et soumettre ses propres notes de frais. Voir [[Guide agents]].
 
 ### Agent validateur (chef de département)
 
-Agent désigné comme **chef** d'un ou plusieurs départements. Il valide ou refuse les notes de frais de ses subordonnés. Voir [Guide Agent validateur](Guide-Agent-Validateur.md).
+Agent désigné comme **chef** d'un ou plusieurs départements. Il valide ou refuse les notes de frais de ses subordonnés. Voir [[Guide responsable]].
 
 ### Administrateur
 
-Membre du Service des Ressources Humaines (SRH) ou équivalent, disposant de droits étendus : gestion des utilisateurs, départements, formulaires, barèmes, statistiques, journal d'activité. Voir [Guide Administrateur](Guide-Admin.md).
+Membre du Service des Ressources Humaines (SRH) ou équivalent, disposant de droits étendus : gestion des utilisateurs, départements, formulaires, barèmes, statistiques, journal d'activité. Voir [[Guide administrateur]].
 
 ### Super administrateur
 
-Administrateur disposant en plus des fonctionnalités techniques : impersonation, restauration d'utilisateurs supprimés, gestion des appareils mobiles. Voir [Guide Super administrateur](Guide-Super-Admin.md).
+Administrateur disposant en plus des fonctionnalités techniques : impersonation, restauration d'utilisateurs supprimés, gestion des appareils mobiles. Voir [[Guide super administrateur]].
 
 ---
 
 ### Note de frais
 
-Document numérique regroupant les frais professionnels d'un agent sur une période, pour lesquels il demande un remboursement. Une note est basée sur un formulaire et contient une ou plusieurs lignes de frais. Son cycle de vie est décrit dans le [Workflow de validation](Workflow-de-validation.md).
+Document numérique regroupant les frais professionnels d'un agent sur une période, pour lesquels il demande un remboursement. Une note est basée sur un formulaire et contient une ou plusieurs lignes de frais. Son cycle de vie est décrit dans le [[Flux de validation]].
 
 ### Ligne de frais (ou *coût*)
 
@@ -134,6 +134,6 @@ Ces détails techniques ne sont pas nécessaires à l'usage quotidien, mais util
 
 ## Voir aussi
 
-- [Home](Home.md)
-- [Workflow de validation](Workflow-de-validation.md)
-- [FAQ](FAQ.md)
+- [[Home]]
+- [[Flux de validation]]
+- [[FAQ]]
