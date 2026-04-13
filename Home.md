@@ -15,7 +15,7 @@ Ce wiki est destiné aux **utilisateurs métier** de SnapFrais. Choisissez votre
 | 👤 **Agent** | Déclare ses propres notes de frais | [[Guide agents]] |
 | ✅ **Agent validateur** | Valide les notes de frais de ses subordonnés | [[Guide responsable]] |
 | 🛠️ **Administrateur** | Gère les utilisateurs, départements, formulaires, barèmes | [[Guide administrateur]] |
-| 🔧 **Super administrateur** | Administration technique, impersonation, support | [[Guide super administrateurs]] |
+| 🔧 **Super administrateur** | Administration technique, impersonation, support | [[Guide super administrateur]] |
 
 ---
 
