@@ -1,74 +1,58 @@
-# 🧾 Gestion des Notes de Frais – Ville d’Andenne
+# SnapFrais — Wiki utilisateur
 
-Bienvenue sur le dépôt officiel de l’application de **gestion des notes de frais** développée en interne à la Ville d’Andenne. Ce projet est né d’un besoin concret : simplifier, moderniser et automatiser le processus de remboursement des frais professionnels dans une administration communale.
+Bienvenue dans la documentation utilisateur de **SnapFrais**, la plateforme de gestion des notes de frais de la Ville d'Andenne.
 
-Ce dépôt a vocation à être partagé, adapté et amélioré dans une logique de collaboration entre collectivités.
-
----
-
-## 🚀 Objectifs du projet
-
-- Dématérialiser les notes de frais (fin du papier et des scans)
-- Réduire les délais de traitement et les erreurs de calcul
-- Offrir un outil adapté aux réalités des services publics locaux
-- Favoriser l'autonomie des agents et des services RH
-- Proposer une solution libre, réutilisable et maintenable
+SnapFrais permet aux agents communaux de déclarer leurs frais professionnels (déplacements, achats, indemnités, etc.), à leurs responsables hiérarchiques de les valider, et au service des Ressources Humaines (SRH) de piloter l'ensemble du processus.
 
 ---
 
-## 🛠️ Fonctionnalités principales
+## À qui s'adresse ce wiki ?
 
-- 🔐 Authentification sécurisée avec gestion des rôles (agent, responsable, SRH)
-- 🧾 Création de frais au **kilomètre**, **forfaitaire** ou **en pourcentage**
-- 📍 Calcul automatique des distances via **Google Maps API**
-- 📎 Téléversement de justificatifs (PDF, tickets, images…)
-- ✅ Validation hiérarchique et envoi automatique au SRH
-- 📊 Tableau de bord selon les rôles, avec filtres et historique
-- 📤 Export en PDF et Excel
-- 🗃️ Archivage numérique par agent et par année
+Ce wiki est destiné aux **utilisateurs métier** de SnapFrais. Choisissez votre guide selon votre rôle :
 
----
-
-## ⚙️ Stack technique
-
-- **Backend** : [Laravel](https://laravel.com/)
-- **Frontend** : [Vue.js](https://vuejs.org/) + [Tailwind CSS](https://tailwindcss.com/)
-- **Base de données** : PostgreSQL
-- **Déploiement** : Laravel Cloud (CI/CD via GitHub Actions)
-- **API utilisée** : Google Maps (distance et itinéraires)
+| Rôle | Description | Guide |
+|---|---|---|
+| 👤 **Agent** | Déclare ses propres notes de frais | [Guide Agent](Guide-Agent.md) |
+| ✅ **Agent validateur** | Valide les notes de frais de ses subordonnés | [Guide Agent validateur](Guide-Agent-Validateur.md) |
+| 🛠️ **Administrateur** | Gère les utilisateurs, départements, formulaires, barèmes | [Guide Administrateur](Guide-Admin.md) |
+| 🔧 **Super administrateur** | Administration technique, impersonation, support | [Guide Super administrateur](Guide-Super-Admin.md) |
 
 ---
 
-## 📝 Licence
+## Pages utiles
 
-Ce projet est distribué sous la **licence GNU GPL v3**.
-
-Cela signifie que vous êtes libre :
-
-- d'utiliser ce code,
-- de l'étudier et de l’adapter à votre collectivité,
-- de le redistribuer (modifié ou non),
-
-…à condition que les versions modifiées soient également publiées sous la même licence.  
-👉 [Texte officiel de la licence](https://www.gnu.org/licenses/gpl-3.0.html)
+- [Premiers pas](Premiers-pas.md) — connexion, CGU, profil, notifications
+- [Workflow de validation](Workflow-de-validation.md) — cycle de vie d'une note de frais
+- [FAQ](FAQ.md) — questions fréquentes
+- [Glossaire](Glossaire.md) — définitions des termes métier
 
 ---
 
-## 🤝 Contribuer
+## Qu'est-ce qu'une « note de frais » dans SnapFrais ?
 
-Vous êtes une commune, un développeur ou une structure publique intéressée par ce projet ?  
-Voici comment participer :
+Une **note de frais** regroupe, pour une période donnée, l'ensemble des frais qu'un agent a engagés dans le cadre de son activité professionnelle et dont il demande le remboursement.
 
-- Proposez des améliorations via des *pull requests*
-- Signalez des bugs via les *issues*
-- Créez des forks pour adapter l’outil à vos besoins
-- Participez à la documentation ou aux tests
+Chaque note de frais :
 
-Un guide d’installation, de configuration et des schémas de base de données sont disponibles dans les autres pages du Wiki.
+- s'appuie sur un **formulaire** (modèle prédéfini par l'administration) ;
+- contient une ou plusieurs **lignes de frais** (kilomètres parcourus, ticket de parking, repas, etc.) ;
+- peut nécessiter des **justificatifs** (photos, PDF, tickets scannés) ;
+- suit un **workflow de validation hiérarchique** : brouillon → soumise → validée ou refusée.
 
 ---
 
-## 📬 Contact
+## Principaux concepts
 
-Développé par **Sébastien Merveille** – Analyste développeur  
-📧 [sebastien.merveille@ac.andenne.be](mailto:sebastien.merveille@ac.andenne.be)
+- **Formulaire** : modèle de note de frais configuré par l'administration (par ex. « Frais de déplacement voiture », « Frais de mission »). Chaque formulaire définit les types de coûts acceptés et les barèmes appliqués.
+- **Barème** : montant de remboursement associé à un type de coût, avec des périodes de validité (par ex. 0,4170 €/km du 1ᵉʳ juillet 2024 au 30 juin 2025).
+- **Département** : unité organisationnelle hiérarchique (un département peut avoir un ou plusieurs chefs et des sous-départements).
+- **Chef de département** : agent validateur d'un département, responsable de valider les notes de frais des membres.
+- **Impersonation** : fonctionnalité réservée au support qui permet à un super administrateur de se connecter temporairement « à la place » d'un utilisateur pour diagnostiquer un problème.
+
+---
+
+## Besoin d'aide ?
+
+- Consultez d'abord la [FAQ](FAQ.md).
+- Pour une question métier (barème, validation, refus…) : contactez le service RH.
+- Pour un bug ou une question technique : contactez le support informatique.
